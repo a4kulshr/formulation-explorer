@@ -1,0 +1,36 @@
+.root {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 18px;
+  touch-action: none;
+  user-select: none;
+}
+
+.track {
+  position: relative;
+  flex: 1;
+  height: 2px;
+  background: var(--axis);
+}
+
+.range {
+  position: absolute;
+  height: 100%;
+  background: var(--match);
+}
+
+.thumb {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--match);
+  border-radius: 50%;
+  background: var(--surface);
+  cursor: grab;
+}
+
+.thumb:active {
+  cursor: grabbing;
+  background: var(--match);
+}

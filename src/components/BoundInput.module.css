@@ -1,0 +1,30 @@
+.input {
+  width: 68px;
+  padding: 1px 2px;
+  border: 1px solid transparent;
+  border-bottom-color: var(--axis);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-3);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.input[data-align='end'] {
+  text-align: right;
+}
+
+.input[data-active] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--match);
+}
+
+.input:hover {
+  border-bottom-color: var(--ink-2);
+}
+
+.input:focus {
+  color: var(--ink);
+  background: var(--surface);
+}

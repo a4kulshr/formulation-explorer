@@ -1,0 +1,188 @@
+.panel h2 {
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.help {
+  max-width: 78ch;
+  margin: 4px 0 14px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 940px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  padding: 0;
+  font-weight: 400;
+  text-align: left;
+}
+
+.nameColumn {
+  width: 190px;
+}
+
+.gapColumn {
+  width: 14px;
+}
+
+.usedByColumn {
+  width: 96px;
+}
+
+.amountColumn {
+  width: 58px;
+}
+
+/* Hover and selection light a whole column through its <col>, so no cell has to re-render. */
+.cellColumn[data-picked] {
+  background: color-mix(in srgb, var(--tag) 13%, transparent);
+}
+
+.cellColumn[data-hovered] {
+  background: var(--rail);
+}
+
+.table thead th {
+  height: 30px;
+  vertical-align: middle;
+}
+
+.experiment {
+  text-align: center;
+}
+
+.pick {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+/* The status dot. A picked column shows its letter badge instead. */
+.pick:empty::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--out);
+}
+
+.pick[data-mark='match']:empty::before {
+  background: var(--match);
+}
+
+.name {
+  padding-right: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cell {
+  position: relative;
+  height: 30px;
+  border-bottom: 1px solid var(--hairline);
+  cursor: pointer;
+}
+
+.bar {
+  position: absolute;
+  bottom: 0;
+  left: 20%;
+  width: 60%;
+  max-height: calc(100% - 4px);
+  border-radius: 2px 2px 0 0;
+  background: var(--out);
+}
+
+.cell[data-mark='match'] .bar {
+  background: var(--match);
+}
+
+.gap {
+  border: 0;
+}
+
+.table .usedBy,
+.table .amount {
+  padding-left: 8px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.table thead .usedBy,
+.table thead .amount {
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+
+.of {
+  display: block;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
+.amount[data-unused] {
+  color: var(--ink-3);
+}
+
+.remove {
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  line-height: 0;
+}
+
+.family th {
+  padding-top: 18px;
+  padding-bottom: 4px;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.family td {
+  padding-top: 18px;
+  padding-bottom: 4px;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
+/* A spanning cell would otherwise be painted with its first column's highlight, all the way across. */
+.family th,
+.family td {
+  background: var(--surface);
+}
+
+.table tbody:first-of-type .family th,
+.table tbody:first-of-type .family td {
+  padding-top: 6px;
+}
+
+tr[data-emphasis='all'] .name,
+tr[data-emphasis='all'] .usedBy {
+  font-weight: 700;
+}
+
+tr[data-emphasis='none'] .name,
+tr[data-emphasis='none'] .usedBy {
+  color: var(--ink-3);
+}

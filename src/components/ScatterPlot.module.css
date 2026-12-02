@@ -1,0 +1,80 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.header h2 {
+  margin-right: auto;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.tool {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink-2);
+}
+
+.tool:hover {
+  background: var(--rail);
+  color: var(--ink);
+}
+
+/* Shown at once on hover or focus; the native title tooltip waits about a second. */
+.tool::after {
+  content: attr(aria-label);
+  position: absolute;
+  top: calc(100% + 5px);
+  right: 0;
+  z-index: 5;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tool:hover::after,
+.tool:focus-visible::after {
+  opacity: 1;
+}
+
+.axisControl {
+  display: flex;
+  margin: 4px 0;
+}
+
+.axisControl[data-align='center'] {
+  justify-content: center;
+}
+
+.grid {
+  stroke: var(--hairline);
+}
+
+.frame {
+  fill: none;
+  stroke: var(--axis);
+}
+
+.tick {
+  fill: var(--ink-2);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.excluded {
+  fill: var(--excluded);
+}

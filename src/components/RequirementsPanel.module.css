@@ -1,0 +1,32 @@
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.header h2 {
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.reset {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--match);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.reset:disabled {
+  color: var(--ink-3);
+  text-decoration: none;
+  cursor: default;
+}
+
+.help {
+  margin: 6px 0 14px;
+  color: var(--ink-2);
+  font-size: 13px;
+}

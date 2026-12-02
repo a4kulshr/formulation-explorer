@@ -1,0 +1,59 @@
+.row {
+  padding: 12px 0 10px;
+  border-top: 1px solid var(--hairline);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 20px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.picks {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  font-stretch: var(--narrow);
+  font-variant-numeric: tabular-nums;
+  list-style: none;
+}
+
+.picks li {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.picks li[data-missed] {
+  color: var(--miss);
+}
+
+.bounds {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.clear {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--match);
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.window {
+  fill: var(--match-wash);
+}

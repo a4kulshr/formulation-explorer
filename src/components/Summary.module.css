@@ -1,0 +1,76 @@
+.headline {
+  max-width: 24em;
+  font-size: 30px;
+  font-stretch: var(--wide);
+  font-weight: 640;
+  line-height: 1.15;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+.lede {
+  max-width: 62ch;
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.fixes ul {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fixes li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-top: 6px;
+}
+
+.fix {
+  padding: 5px 11px;
+  border: 1px solid var(--match);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--match);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.fix:hover {
+  background: var(--match);
+  color: var(--surface);
+}
+
+.gain {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 16px 0 0;
+  padding: 0;
+  color: var(--ink-2);
+  font-size: 13px;
+  list-style: none;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legendTag {
+  fill: var(--tag-ink);
+  font-size: 9.5px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+}

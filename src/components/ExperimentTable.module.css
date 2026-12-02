@@ -1,0 +1,124 @@
+.panel h2 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--hairline);
+  font-weight: 400;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table thead th {
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-bottom-color: var(--axis);
+  vertical-align: bottom;
+}
+
+.table .numeric {
+  text-align: right;
+}
+
+.table .check {
+  width: 28px;
+  padding-right: 0;
+}
+
+.check input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--match);
+  vertical-align: -2px;
+}
+
+.sort {
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-stretch: var(--narrow);
+}
+
+.sort:hover {
+  color: var(--ink);
+}
+
+.arrow {
+  display: inline-block;
+  width: 1em;
+  text-align: center;
+}
+
+th[aria-sort] .sort {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.table tbody tr {
+  cursor: pointer;
+}
+
+.table tbody tr[data-hovered] {
+  background: var(--rail);
+}
+
+.table tbody tr[data-out] {
+  color: var(--ink-2);
+}
+
+.experiment {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 600;
+}
+
+.date {
+  color: var(--ink-3);
+  font-weight: 400;
+}
+
+.status {
+  width: 150px;
+}
+
+.idle {
+  color: var(--ink-3);
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--match);
+}
+
+.gap {
+  display: inline-block;
+  width: 74px;
+  color: var(--miss);
+  font-size: 12px;
+  font-stretch: var(--narrow);
+  text-align: right;
+}
