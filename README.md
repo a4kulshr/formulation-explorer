@@ -3,6 +3,8 @@
 A front end for a take-home dataset: 25 rubber compound experiments, each with a recipe (18
 ingredients and an oven temperature) and five measured properties.
 
+**Live:** https://a4kulshr.github.io/formulation-explorer/
+
 It answers the question a formulator brings to past data: **which experiments already meet my
 targets, and what did they have in common?**
 
